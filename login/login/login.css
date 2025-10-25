@@ -1,0 +1,48 @@
+* { 
+    box-sizing: border-box;
+    margin: 15px;
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #b3256e, #151e72);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginpage {
+    background-color: #fff;
+    padding: 30px 30px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(125, 78, 108, 0.2);
+    text-align: center;
+    width: 300px;              /* optional: sets a nice fixed width */
+}
+
+.loginpage input {
+    width: 80%;                /* optional: consistent width */
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+.loginpage button {
+    width: 50%;
+    padding: 10px;
+    background-color: #5563DE;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.loginpage button:hover {
+    background-color: #3b4ecb;
+}
